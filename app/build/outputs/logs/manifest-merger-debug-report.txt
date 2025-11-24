@@ -1,0 +1,103 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:3:1-34:12
+INJECTED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:3:1-34:12
+INJECTED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:3:1-34:12
+INJECTED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:3:1-34:12
+MERGED from [com.android.support:appcompat-v7:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\2f4b0b4a692eb8fe3f7ef16a2c9ab557\transformed\appcompat-v7-27.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support.constraint:constraint-layout:1.1.2] C:\Users\Admin\.gradle\caches\8.13\transforms\aca2f7efe1cd35027280b9851ed415e8\transformed\constraint-layout-1.1.2\AndroidManifest.xml:2:1-11:12
+MERGED from [com.android.support:support-fragment:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\0da2d14b6d6742141b9613c7f4cd8384\transformed\support-fragment-27.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:animated-vector-drawable:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\a05fb20accbb6526bc07244cb564680a\transformed\animated-vector-drawable-27.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-core-ui:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\4e01d1333c214bd291634c0c49289043\transformed\support-core-ui-27.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-core-utils:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\bf4d6809fc19283eea79265b0faa0314\transformed\support-core-utils-27.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-vector-drawable:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\5dd78111c631ce481cbb9b2acd99efca\transformed\support-vector-drawable-27.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-compat:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\3cbb10637489874f42710fce79afea03\transformed\support-compat-27.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:livedata-core:1.1.0] C:\Users\Admin\.gradle\caches\8.13\transforms\68e41140a84b0b49853f0061ca630d5f\transformed\livedata-core-1.1.0\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:viewmodel:1.1.0] C:\Users\Admin\.gradle\caches\8.13\transforms\a41e593bb0e75333b4e5c51da33321ef\transformed\viewmodel-1.1.0\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:runtime:1.1.0] C:\Users\Admin\.gradle\caches\8.13\transforms\5c658be27d6717e114e66f2a237edbce\transformed\runtime-1.1.0\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.core:runtime:1.1.0] C:\Users\Admin\.gradle\caches\8.13\transforms\6ec18a52b39c5dc897e539e7ef558ac6\transformed\runtime-1.1.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:3:11-69
+application
+ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:5:5-32:19
+INJECTED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:5:5-32:19
+MERGED from [com.android.support.constraint:constraint-layout:1.1.2] C:\Users\Admin\.gradle\caches\8.13\transforms\aca2f7efe1cd35027280b9851ed415e8\transformed\constraint-layout-1.1.2\AndroidManifest.xml:9:5-20
+MERGED from [com.android.support.constraint:constraint-layout:1.1.2] C:\Users\Admin\.gradle\caches\8.13\transforms\aca2f7efe1cd35027280b9851ed415e8\transformed\constraint-layout-1.1.2\AndroidManifest.xml:9:5-20
+	android:extractNativeLibs
+		INJECTED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml
+	android:supportsRtl
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:9:9-35
+	android:label
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:8:9-41
+	android:icon
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:7:9-43
+	android:allowBackup
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:10:9-40
+activity#com.example.android.hellosharedprefs.MainActivity
+ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:11:9-17:20
+	android:name
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:11:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:12:13-16:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:13:17-68
+	android:name
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:13:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:15:17-76
+	android:name
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:15:27-74
+activity#com.example.android.hellosharedprefs.SettingsActivity
+ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:20:9-29:20
+	android:parentActivityName
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:23:13-55
+	android:label
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:22:13-37
+	android:name
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:21:13-45
+meta-data#android.support.PARENT_ACTIVITY
+ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:26:13-28:49
+	android:value
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:28:17-46
+	android:name
+		ADDED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:27:17-63
+uses-sdk
+INJECTED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml
+MERGED from [com.android.support:appcompat-v7:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\2f4b0b4a692eb8fe3f7ef16a2c9ab557\transformed\appcompat-v7-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:appcompat-v7:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\2f4b0b4a692eb8fe3f7ef16a2c9ab557\transformed\appcompat-v7-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support.constraint:constraint-layout:1.1.2] C:\Users\Admin\.gradle\caches\8.13\transforms\aca2f7efe1cd35027280b9851ed415e8\transformed\constraint-layout-1.1.2\AndroidManifest.xml:5:5-7:41
+MERGED from [com.android.support.constraint:constraint-layout:1.1.2] C:\Users\Admin\.gradle\caches\8.13\transforms\aca2f7efe1cd35027280b9851ed415e8\transformed\constraint-layout-1.1.2\AndroidManifest.xml:5:5-7:41
+MERGED from [com.android.support:support-fragment:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\0da2d14b6d6742141b9613c7f4cd8384\transformed\support-fragment-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-fragment:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\0da2d14b6d6742141b9613c7f4cd8384\transformed\support-fragment-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:animated-vector-drawable:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\a05fb20accbb6526bc07244cb564680a\transformed\animated-vector-drawable-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:animated-vector-drawable:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\a05fb20accbb6526bc07244cb564680a\transformed\animated-vector-drawable-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-ui:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\4e01d1333c214bd291634c0c49289043\transformed\support-core-ui-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-ui:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\4e01d1333c214bd291634c0c49289043\transformed\support-core-ui-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-utils:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\bf4d6809fc19283eea79265b0faa0314\transformed\support-core-utils-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-utils:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\bf4d6809fc19283eea79265b0faa0314\transformed\support-core-utils-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-vector-drawable:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\5dd78111c631ce481cbb9b2acd99efca\transformed\support-vector-drawable-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-vector-drawable:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\5dd78111c631ce481cbb9b2acd99efca\transformed\support-vector-drawable-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-compat:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\3cbb10637489874f42710fce79afea03\transformed\support-compat-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-compat:27.1.1] C:\Users\Admin\.gradle\caches\8.13\transforms\3cbb10637489874f42710fce79afea03\transformed\support-compat-27.1.1\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata-core:1.1.0] C:\Users\Admin\.gradle\caches\8.13\transforms\68e41140a84b0b49853f0061ca630d5f\transformed\livedata-core-1.1.0\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata-core:1.1.0] C:\Users\Admin\.gradle\caches\8.13\transforms\68e41140a84b0b49853f0061ca630d5f\transformed\livedata-core-1.1.0\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:viewmodel:1.1.0] C:\Users\Admin\.gradle\caches\8.13\transforms\a41e593bb0e75333b4e5c51da33321ef\transformed\viewmodel-1.1.0\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:viewmodel:1.1.0] C:\Users\Admin\.gradle\caches\8.13\transforms\a41e593bb0e75333b4e5c51da33321ef\transformed\viewmodel-1.1.0\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:runtime:1.1.0] C:\Users\Admin\.gradle\caches\8.13\transforms\5c658be27d6717e114e66f2a237edbce\transformed\runtime-1.1.0\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:runtime:1.1.0] C:\Users\Admin\.gradle\caches\8.13\transforms\5c658be27d6717e114e66f2a237edbce\transformed\runtime-1.1.0\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.core:runtime:1.1.0] C:\Users\Admin\.gradle\caches\8.13\transforms\6ec18a52b39c5dc897e539e7ef558ac6\transformed\runtime-1.1.0\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.core:runtime:1.1.0] C:\Users\Admin\.gradle\caches\8.13\transforms\6ec18a52b39c5dc897e539e7ef558ac6\transformed\runtime-1.1.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml

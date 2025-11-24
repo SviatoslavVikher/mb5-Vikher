@@ -1,0 +1,79 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<!--
+3  Copyright (C) 2016 Google Inc.
+4  Licensed under the Apache License, Version 2.0 (the "License");
+5  you may not use this file except in compliance with the License.
+6  You may obtain a copy of the License at
+7       http://www.apache.org/licenses/LICENSE-2.0
+8  Unless required by applicable law or agreed to in writing, software
+9  distributed under the License is distributed on an "AS IS" BASIS,
+10  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+11  See the License for the specific language governing permissions and
+12  limitations under the License.
+13-->
+14<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+15    package="com.example.android.hellosharedprefs"
+16    android:versionCode="1"
+17    android:versionName="1.0" >
+18
+19    <uses-sdk
+20        android:minSdkVersion="16"
+20-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml
+21        android:targetSdkVersion="27" />
+21-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml
+22
+23    <application
+23-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:17:5-44:19
+24        android:allowBackup="true"
+24-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:18:9-35
+25        android:debuggable="true"
+26        android:icon="@mipmap/ic_launcher"
+26-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:19:9-43
+27        android:label="@string/app_name"
+27-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:20:9-41
+28        android:supportsRtl="true"
+28-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:21:9-35
+29        android:testOnly="true"
+30        android:theme="@style/AppTheme" >
+30-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:22:9-40
+31        <activity android:name="com.example.android.hellosharedprefs.MainActivity" >
+31-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:23:9-29:20
+31-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:23:19-47
+32            <intent-filter>
+32-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:24:13-28:29
+33                <action android:name="android.intent.action.MAIN" />
+33-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:25:17-68
+33-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:25:25-66
+34
+35                <category android:name="android.intent.category.LAUNCHER" />
+35-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:27:17-76
+35-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:27:27-74
+36            </intent-filter>
+37        </activity>
+38
+39        <!-- === ДОДАНО НОВУ ACTIVITY === -->
+40        <activity
+40-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:32:9-41:20
+41            android:name="com.example.android.hellosharedprefs.SettingsActivity"
+41-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:33:13-45
+42            android:label="Settings"
+42-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:34:13-37
+43            android:parentActivityName="com.example.android.hellosharedprefs.MainActivity" >
+43-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:35:13-55
+44
+45            <!--
+46                 Додаємо 'parentActivityName' щоб кнопка "Назад"
+47                 в ActionBar повертала нас на MainActivity
+48            -->
+49            <meta-data
+49-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:38:13-40:49
+50                android:name="android.support.PARENT_ACTIVITY"
+50-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:39:17-63
+51                android:value=".MainActivity" />
+51-->C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\AndroidManifest.xml:40:17-46
+52        </activity>
+53        <!-- ========================== -->
+54
+55    </application>
+56
+57</manifest>

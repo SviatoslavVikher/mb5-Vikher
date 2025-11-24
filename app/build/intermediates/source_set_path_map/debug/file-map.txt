@@ -1,0 +1,12 @@
+com.example.android.hellosharedprefs.app-support-compat-27.1.1-0 C:\Users\Admin\.gradle\caches\transforms-3\2cbea71516052913a41680b528257bb9\transformed\support-compat-27.1.1\res
+com.example.android.hellosharedprefs.app-appcompat-v7-27.1.1-1 C:\Users\Admin\.gradle\caches\transforms-3\3f3b492769595d13ea746d6329b8941e\transformed\appcompat-v7-27.1.1\res
+com.example.android.hellosharedprefs.app-constraint-layout-1.1.2-2 C:\Users\Admin\.gradle\caches\transforms-3\74b34f8eac3c45dad9acd7975447fc64\transformed\constraint-layout-1.1.2\res
+com.example.android.hellosharedprefs.app-support-core-ui-27.1.1-3 C:\Users\Admin\.gradle\caches\transforms-3\b317bee392a17e6fc96fc513a23a6626\transformed\support-core-ui-27.1.1\res
+com.example.android.hellosharedprefs.app-pngs-4 C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\build\generated\res\pngs\debug
+com.example.android.hellosharedprefs.app-resValues-5 C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\build\generated\res\resValues\debug
+com.example.android.hellosharedprefs.app-rs-6 C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\build\generated\res\rs\debug
+com.example.android.hellosharedprefs.app-mergeDebugResources-7 C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.example.android.hellosharedprefs.app-mergeDebugResources-8 C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.example.android.hellosharedprefs.app-merged_res-9 C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\build\intermediates\merged_res\debug
+com.example.android.hellosharedprefs.app-debug-10 C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\debug\res
+com.example.android.hellosharedprefs.app-main-11 C:\Users\Admin\AndroidStudioProjects\MB5Vikher\app\src\main\res

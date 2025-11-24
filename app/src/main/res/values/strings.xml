@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HelloSharedPrefs</string>
+    <string name="count">Count</string>
+    <string name="reset">Reset</string>
+    <string name="edit_settings">Edit Settings</string>
+</resources>
